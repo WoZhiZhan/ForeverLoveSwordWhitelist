@@ -1533,5 +1533,15 @@
     "allowed": true,
     "expires": "*",
     "versions": "*"
+  },
+  "4508f914662097e89013cbdb2f32ed1927c3ca073d7348b94ac955ecfbcdafb7": {
+    "allowed": true,
+    "expires": "*",
+    "versions": "*"
+  },
+  "4b5c36cf0ae4e49ca2c62015c1d4e351ea237b7b65ad2937cba0be374d0bdea5": {
+    "allowed": true,
+    "expires": "*",
+    "versions": "*"
   }
 }
